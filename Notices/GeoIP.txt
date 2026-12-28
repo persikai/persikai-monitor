@@ -1,0 +1,1 @@
+DB-IP Lite IP to Country CSV, December 2026. Data by DB-IP.com, CC BY 4.0. Source: https://db-ip.com/db/lite.php - License: https://creativecommons.org/licenses/by/4.0/ - Raw CSV MD5 verified: 5e117aaaf41be5df502c02ca224088d0. Country classification is approximate; no network lookups of addresses.
